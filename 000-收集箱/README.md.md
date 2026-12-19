@@ -1,43 +1,13 @@
-<h2>Hello there, Long may the sun shine!</h2>
-<!-- <img src="https://media.giphy.com/media/Xbh5F28Dog6SjJCL8F/giphy.gif" width="50"><img src="https://media.giphy.com/media/RNQ4f8D08aWve2k15t/giphy.gif" width="50"> -->
+![MarioGogogo · Long may the sun shine! 西湖日出，一只小青蛙在湖边敲代码](./west-lake.png)
 
-<img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
+### 你好，我是 Wall-E 👋
 
-Hi, I am MarioGogogo. And I go by Wall-E😃.
+我在杭州做前端。写代码时，如果一件事每天都得重复好几遍，我就会想，能不能给它写个工具？
 
-A web developer from China.
+### 我做的小工具
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=MarioGogogo&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
+- **[LogBridge](https://github.com/MarioGogogo/LogBridge)** · 把手机上的点击、网络请求和后端日志串起来，在一个窗口里排查问题。
+- **[FrogTransfer 青蛙快传](https://github.com/MarioGogogo/FrogTransfer)** · 不用注册，上传大文件后发个链接就能分享。
+- **[ForgNote](https://github.com/MarioGogogo/ForgNote)** · 两台电脑没法共享剪贴板？打开同一个网址，就能传几行文字。
 
-## 🎖 🧑🏼‍💻 About me
-
-**💼 Currently working as:**
-
-Front-end Engineer, based in Hangzhou, at XR WEB Coder.
-
-**🌱 Currently working on:**
-
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/html-5.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/css-3.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/vue.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/es6.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/nodejs-icon.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/webpack.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/vitejs.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/parcel-icon.svg"></a></code>
-
-
-**🎯 Learing and Looking forward to learn:**
-
-TODO：LeetCode and FE-Interview
-
-
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/typescript-icon.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/dart.svg"></a></code>
-<code><a href="javascript:;" target="_blank"><img height="50" src="https://cdn.svgporn.com/logos/flutter.svg"></a></code>
-
-
-<!-- **📫  Reach me at:** -->
-
+常用技术　`TypeScript` `React` `Vue` `React Native` `Node.js`
