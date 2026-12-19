@@ -683,11 +683,11 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 43,
+        "line": 0,
         "ch": 0
       },
       "to": {
-        "line": 43,
+        "line": 17,
         "ch": 0
       }
     },
