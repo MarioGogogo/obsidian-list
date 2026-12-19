@@ -664,5 +664,33 @@
       }
     },
     "expandedKeys": []
+  },
+  "000-收集箱/github.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "000-收集箱/README.md.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 43,
+        "ch": 0
+      },
+      "to": {
+        "line": 43,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
   }
 }
