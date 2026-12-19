@@ -7,5 +7,6 @@
   "monospaceFontFamily": "LXGW WenKai Mono",
   "enabledCssSnippets": [
     "line-space"
-  ]
+  ],
+  "showRibbon": true
 }
